@@ -43,7 +43,8 @@ JOBS='
 0 8,11,17,18 * * 1-5  commute-traffic.yaml skip_off_days=true
 # Every 10-30 minutes.
 */15 * * * *  cloudflare-private-deploy.yaml
-*/10 * * * *  terraform-free-tier-oci.yaml
+# Paused, put back to turn the OCI claimer on again:
+# */10 * * * *  terraform-free-tier-oci.yaml
 */30 * * * *  vercel-private-deploy.yaml
 7,37 * * * *  apps-private-build.yaml
 */30 * * * *  workflow-cleanup-job.yaml
