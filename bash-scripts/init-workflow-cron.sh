@@ -46,7 +46,7 @@ JOBS='
 # Paused, put back to turn the OCI claimer on again:
 # */10 * * * *  terraform-free-tier-oci.yaml
 */30 * * * *  vercel-private-deploy.yaml
-7,37 * * * *  apps-private-build.yaml
+# Paused: 7,37 * * * *  apps-private-build.yaml
 */30 * * * *  workflow-cleanup-job.yaml
 # Builders and chores (their old UTC crons, +7 hours).
 23 1,7,13,19 * * *  builder-tools-mi3-padavan-firmware-builder.yml only_if_updated=true
